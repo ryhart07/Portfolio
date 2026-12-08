@@ -1,0 +1,40 @@
+{% extends "mockup/base.html" %}
+
+{% block title %}Contact{% endblock %}
+
+{% block content %}
+  <main>
+    <header class="hero">
+      <div class="hero-card">
+        <h1>Let's <mark>talk</mark>!</h1>
+        <p>Have a project in mind, an idea to share, or a question about code? The best way to reach me is through GitHub.</p>
+        <div class="button-row">
+          <a class="button" href="https://github.com/ryhart07" target="_blank" rel="noopener noreferrer">Find me on GitHub</a>
+          <a class="button button-alt" href="{{ url_for('mockup_projects') }}">See my projects</a>
+        </div>
+      </div>
+      <div class="badge">Say<br>hi!</div>
+    </header>
+
+    <section>
+      <h2 class="heading-tag">Good things to chat about</h2>
+      <div class="three-col">
+        <article class="panel">
+          <span>01</span>
+          <h3>Websites</h3>
+          <p>Responsive, clean sites that work well on every screen.</p>
+        </article>
+        <article class="panel">
+          <span>02</span>
+          <h3>Web apps</h3>
+          <p>Practical apps built with Python, Flask and JavaScript.</p>
+        </article>
+        <article class="panel">
+          <span>03</span>
+          <h3>Learning together</h3>
+          <p>Collaborations, feedback and ways to keep growing as a developer.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+{% endblock %}

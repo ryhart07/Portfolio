@@ -14,5 +14,17 @@ def projects():
 def contact():
     return render_template('contact.html')
 
+@app.route('/mockup')
+def mockup_home():
+    return render_template('mockup/home.html')
+
+@app.route('/mockup/projects')
+def mockup_projects():
+    return render_template('mockup/projects.html')
+
+@app.route('/mockup/contact')
+def mockup_contact():
+    return render_template('mockup/contact.html')
+
 if __name__ == '__main__':
     app.run(debug=True, port=2007)

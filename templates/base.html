@@ -7,22 +7,37 @@
     <title>{% block title %}Error{% endblock %}</title>
   </head>
   <body>
+    <div class="bg-shapes" aria-hidden="true">
+      <span class="circle"></span>
+      <span class="square"></span>
+      <span class="ring"></span>
+      <span class="pill"></span>
+      <span class="dot"></span>
+      <span class="star">★</span>
+    </div>
     <header>
       <nav>
+        <a class="nav-brand" href="{{ url_for('home') }}">Ryan Hartley</a>
         <ul>
           <li><a href="{{ url_for('home') }}" {% if request.endpoint == 'home' %}aria-current="page"{% endif %}>Home</a></li>
           <li><a href="{{ url_for('projects') }}" {% if request.endpoint == 'projects' %}aria-current="page"{% endif %}>Projects</a></li>
           <li><a href="{{ url_for('contact') }}" {% if request.endpoint == 'contact' %}aria-current="page"{% endif %}>Contact</a></li>
-          <li><a href="https://github.com/ryhart07" target="_blank" class="github-link" aria-label="GitHub">GitHub</a></li>
+          <!--<li><a href="{{ url_for('mockup_home') }}">Mockup</a></li>-->
+          <li><a href="https://github.com/ryhart07" target="_blank" rel="noopener noreferrer">GitHub<img src="../static/images/link-img.png" alt="GitHub"></a></li>
         </ul>
       </nav>
     </header>
     {% block content %}{% endblock %}
     <footer>
-      <p>&copy; 2026 Ryan's Portfolio</p>
-      <hr>
-      <p>Built with passion and dedication.</p>
-      <p>No data is collected.</p>
+      <div>
+        <strong>Ryan's Portfolio</strong>
+        <p>Built with passion and dedication.</p>
+      </div>
+      <div>
+        <p>&copy; 2026 Ryan's Portfolio</p>
+        <p>No data is collected.</p>
+      </div>
     </footer>
+    <script src="{{ url_for('static', filename='scripts/script.js') }}"></script>
   </body>
 </html>

@@ -1,0 +1,83 @@
+{% extends "mockup/base.html" %}
+
+{% block title %}Home{% endblock %}
+
+{% block content %}
+  <main>
+    <header class="hero">
+      <div class="hero-card">
+        <h1>Hi, I'm <mark>Ryan</mark>. I build <mark>websites</mark> that work.</h1>
+        <p>I make responsive sites and practical apps, and I'm getting better at front-end and back-end development with every project.</p>
+        <div class="button-row">
+          <a class="button" href="{{ url_for('mockup_projects') }}">See my projects</a>
+          <a class="button button-alt" href="{{ url_for('mockup_contact') }}">Say hello</a>
+        </div>
+      </div>
+      <div class="badge">Learning<br>every<br>day!</div>
+    </header>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>HTML ★ CSS ★ JavaScript ★ React ★ Flask ★ Python ★ SQL ★ Pandas ★</span>
+        <span>HTML ★ CSS ★ JavaScript ★ React ★ Flask ★ Python ★ SQL ★ Pandas ★</span>
+      </div>
+    </div>
+
+    <section>
+      <h2 class="heading-tag">Stuff I've made</h2>
+      <div class="projects">
+        <article class="project">
+          <img src="{{ url_for('static', filename='images/greatfortheplanet.png') }}" alt="Great for the Planet website preview">
+          <div>
+            <span>No. 01</span>
+            <h3>Great for the Planet</h3>
+            <a href="https://ryhart07.github.io/greatfortheplanet" target="_blank" rel="noopener noreferrer">Take a look →</a>
+          </div>
+        </article>
+        <article class="project">
+          <img src="{{ url_for('static', filename='images/ShoppingList.png') }}" alt="Shopping List website preview">
+          <div>
+            <span>No. 02</span>
+            <h3>Shopping List</h3>
+            <a href="https://ryhart07.github.io/shopping_list" target="_blank" rel="noopener noreferrer">Take a look →</a>
+          </div>
+        </article>
+        <article class="project">
+          <img src="{{ url_for('static', filename='images/NSI.png') }}" alt="North Sentinel Island website preview">
+          <div>
+            <span>No. 03</span>
+            <h3>North Sentinel Island</h3>
+            <a href="https://ryhart07.github.io/northsentinalisland" target="_blank" rel="noopener noreferrer">Take a look →</a>
+          </div>
+        </article>
+      </div>
+      <p class="section-action"><a class="button button-alt" href="{{ url_for('mockup_projects') }}">See all projects</a></p>
+    </section>
+
+    <section class="two-col">
+      <div class="panel">
+        <h2>About me</h2>
+        <p>I like turning ideas into working websites. Each project is a chance to practise clean design, responsive layouts, Python, JavaScript and the foundations of web development.</p>
+      </div>
+      <div class="panel">
+        <h2>My toolkit</h2>
+        <ul class="skills">
+          <li><img src="{{ url_for('static', filename='images/html.png') }}" alt="">HTML</li>
+          <li><img src="{{ url_for('static', filename='images/css.png') }}" alt="">CSS</li>
+          <li><img src="{{ url_for('static', filename='images/javascript.png') }}" alt="">JavaScript</li>
+          <li><img src="{{ url_for('static', filename='images/react.png') }}" alt="">React</li>
+          <li><img src="{{ url_for('static', filename='images/flask.png') }}" alt="">Flask</li>
+          <li><img src="{{ url_for('static', filename='images/python.png') }}" alt="">Python</li>
+          <li><img src="{{ url_for('static', filename='images/sql.png') }}" alt="">SQL</li>
+          <li><img src="{{ url_for('static', filename='images/pandas.png') }}" alt="">Pandas</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="cta">
+      <h2>Got an idea? Let's build it!</h2>
+      <p>I'm always up for a new project, a collaboration, or a chat about code.</p>
+      <a class="button" href="{{ url_for('mockup_contact') }}">Get in touch</a>
+    </section>
+  </main>
+{% endblock %}

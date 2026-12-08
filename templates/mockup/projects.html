@@ -1,0 +1,56 @@
+{% extends "mockup/base.html" %}
+
+{% block title %}Projects{% endblock %}
+
+{% block content %}
+  <main>
+    <header class="panel page-head">
+      <h1>Stuff I've made</h1>
+      <p>Three projects so far, in chronological order.</p>
+    </header>
+
+    <section>
+      <article class="project-row">
+        <a class="project-shot" href="https://ryhart07.github.io/greatfortheplanet" target="_blank" rel="noopener noreferrer">
+          <img src="{{ url_for('static', filename='images/greatfortheplanet.png') }}" alt="Great for the Planet website preview">
+        </a>
+        <div class="panel">
+          <span>No. 01</span>
+          <h2>Great for the Planet</h2>
+          <p>A website about taking climate action, with a clear call to work together to reduce global carbon emissions.</p>
+          <a class="button" href="https://ryhart07.github.io/greatfortheplanet" target="_blank" rel="noopener noreferrer">Visit site →</a>
+        </div>
+      </article>
+
+      <article class="project-row">
+        <a class="project-shot" href="https://ryhart07.github.io/shopping_list" target="_blank" rel="noopener noreferrer">
+          <img src="{{ url_for('static', filename='images/ShoppingList.png') }}" alt="Shopping List website preview">
+        </a>
+        <div class="panel">
+          <span>No. 02</span>
+          <h2>Shopping List</h2>
+          <p>A shopping list app where each item can be marked complete or deleted.</p>
+          <a class="button" href="https://ryhart07.github.io/shopping_list" target="_blank" rel="noopener noreferrer">Visit site →</a>
+        </div>
+      </article>
+
+      <article class="project-row">
+        <a class="project-shot" href="https://ryhart07.github.io/northsentinalisland" target="_blank" rel="noopener noreferrer">
+          <img src="{{ url_for('static', filename='images/NSI.png') }}" alt="North Sentinel Island website preview">
+        </a>
+        <div class="panel">
+          <span>No. 03</span>
+          <h2>North Sentinel Island</h2>
+          <p>An informational website about North Sentinel Island and the North Sentinelese people.</p>
+          <a class="button" href="https://ryhart07.github.io/northsentinalisland" target="_blank" rel="noopener noreferrer">Visit site →</a>
+        </div>
+      </article>
+    </section>
+
+    <section class="cta">
+      <h2>Want to build something together?</h2>
+      <p>I'm always up for a new project, a collaboration, or a chat about code.</p>
+      <a class="button" href="{{ url_for('mockup_contact') }}">Get in touch</a>
+    </section>
+  </main>
+{% endblock %}
