@@ -10,16 +10,19 @@
     <header>
       <nav>
         <ul>
-          <li><a href="{{ url_for('home') }}" {% if request.endpoint == 'home' %}aria-current="page"{% endif %}>{% if request.endpoint == 'home' %}<span class="nav-pill" aria-hidden="true"></span>{% endif %}Home</a></li>
-          <li><a href="{{ url_for('projects') }}" {% if request.endpoint == 'projects' %}aria-current="page"{% endif %}>{% if request.endpoint == 'projects' %}<span class="nav-pill" aria-hidden="true"></span>{% endif %}Projects</a></li>
-          <li><a href="{{ url_for('contact') }}" {% if request.endpoint == 'contact' %}aria-current="page"{% endif %}>{% if request.endpoint == 'contact' %}<span class="nav-pill" aria-hidden="true"></span>{% endif %}Contact</a></li>
+          <li><a href="{{ url_for('home') }}" {% if request.endpoint == 'home' %}aria-current="page"{% endif %}>Home</a></li>
+          <li><a href="{{ url_for('projects') }}" {% if request.endpoint == 'projects' %}aria-current="page"{% endif %}>Projects</a></li>
+          <li><a href="{{ url_for('contact') }}" {% if request.endpoint == 'contact' %}aria-current="page"{% endif %}>Contact</a></li>
+          <li><a href="https://github.com/ryhart07" target="_blank" class="github-link" aria-label="GitHub">GitHub</a></li>
         </ul>
       </nav>
     </header>
     {% block content %}{% endblock %}
     <footer>
       <p>&copy; 2026 Ryan's Portfolio</p>
+      <hr>
+      <p>Built with passion and dedication.</p>
+      <p>No data is collected.</p>
     </footer>
-    <script src="{{ url_for('static', filename='script.js') }}"></script>
   </body>
 </html>
