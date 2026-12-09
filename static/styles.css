@@ -10,7 +10,9 @@
   --yellow: #ffd23f;
   --mint: #8be0c1;
   --sky: #8fc7ff;
-  --shadow: 6px 6px 0 var(--ink);
+  --shadow: 2px 2px 0 var(--ink);
+  --shadow-hover: 4px 4px 0 var(--ink);
+  --card-shadow: 8px 8px 0 var(--ink);
   --text-color: #000000;
   --header-background: rgba(45, 10, 10, 0.9);
   --card-background: #58585866;
@@ -100,6 +102,7 @@ body > header {
   background-color: var(--paper);
   border-bottom: 3px solid black;
   backdrop-filter: blur(10px);
+  margin-bottom: 2rem;
 }
 
 nav {
@@ -128,13 +131,13 @@ nav ul {
   font-family: var(--accent-font);
   font-size: 1.25rem;
   transform: rotate(-2deg);
-  box-shadow: 2px 2px 0 var(--ink);
+  box-shadow: var(--shadow);
   transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .nav-brand:hover {
   transform: rotate(-1deg) scale(1.05);
-  box-shadow: 4px 4px 0 var(--ink);
+  box-shadow: var(--shadow-hover);
 }
 
 nav a {
@@ -161,7 +164,7 @@ nav a:not(.nav-brand):not([href="https://github.com/ryhart07"]):hover {
   background-color: var(--mint);
   border-color: var(--ink);
   transform: rotate(-1deg) scale(1.05);
-  box-shadow: 4px 4px 0 var(--ink);
+  box-shadow: var(--shadow-hover);
 }
 
 nav a[href="https://github.com/ryhart07"] {
@@ -180,7 +183,7 @@ nav a[href="https://github.com/ryhart07"] img {
 nav a[href="https://github.com/ryhart07"]:hover {
   border-color: var(--ink);
   transform: rotate(-1deg) scale(1.05);
-  box-shadow: 4px 4px 0 var(--ink);
+  box-shadow: var(--shadow-hover);
 }
 
 /********************************************************************************
@@ -188,7 +191,9 @@ nav a[href="https://github.com/ryhart07"]:hover {
 *********************************************************************************/
 
 main {
-  padding: 0 2rem 2rem;
+  margin: 2.5rem max(2rem, calc((100% - 1200px) / 2));
+  padding-left: 2rem;
+  padding-right: 2rem;
 }
 
 /********************************************************************************
@@ -196,33 +201,118 @@ main {
 *********************************************************************************/
 
 .intro-header {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  height: 50vh;
-  text-align: center;
+  background-color: var(--paper);
+  border-radius: 25px;
+  padding: 3rem;
+  border: 2px solid var(--ink);
+  transform: rotate(-2deg);
+  width: 40rem;
+  box-shadow: var(--card-shadow);
+  transition: 0.2s ease;
+}
+
+.intro-header:hover {
+  transform: rotate(-1deg) scale(1.02);
+  box-shadow: var(--card-shadow);
 }
 
 .intro-header h1 {
-  font-size: 3rem;
+  font-size: 5.5rem;
   color: var(--text-color);
 }
 
-section {
-  padding: 2rem 0;
-}
-
-section h2 {
-  text-align: center;
+.intro-header p {
+  font-size: 1.25rem;
   color: var(--text-color);
-  font-size: 2rem;
   margin-bottom: 1rem;
 }
 
-section p {
-  text-align: center;
+.intro-header ul {
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+  list-style: none;
+}
+
+.intro-header ul li a {
+  display: flex;
+  flex-direction: row;
   color: var(--text-color);
+  text-decoration: none;
+  background-color: var(--mint);
+  padding: 5px 17px;
+  border: 3px solid var(--ink);
+  border-radius: 0.5rem;
+  font-family: var(--accent-font);
+  font-size: 1.25rem;
+  transform: rotate(-2deg);
+  box-shadow: var(--shadow);
+  width: fit-content;
+  transition: 0.2s ease;
+}
+
+.intro-header ul li a:hover {
+  background-color: var(--mint);
+  transform: rotate(-1deg) scale(1.05);
+  box-shadow: var(--shadow-hover);
+}
+
+.intro-header ul li a[href="https://github.com/ryhart07"] {
+  display: flex;
+  flex-direction: row;
+  background-color: var(--yellow);
+  border-color: var(--ink);
+  transform: rotate(2deg);
+  box-shadow: var(--shadow);
+}
+
+.intro-header ul li a[href="https://github.com/ryhart07"] img {
+  filter: invert(1);
+}
+
+.intro-header ul li a[href="https://github.com/ryhart07"]:hover {
+  border-color: var(--ink);
+  transform: rotate(-1deg) scale(1.05);
+  box-shadow: var(--shadow-hover);
+}
+
+/********************************************************************************
+                                Homepage Projects
+*********************************************************************************/
+
+.projects-section {
+  margin-top: 2.5rem;
+  padding: 2rem 0;
+}
+
+.projects-section h2 {
+  display: flex;
+  flex-direction: row;
+  color: var(--text-color);
+  text-decoration: none;
+  background-color: var(--sky);
+  padding: 5px 17px;
+  border: 3px solid var(--ink);
+  border-radius: 0.2rem;
+  font-family: var(--accent-font);
+  font-size: 1.25rem;
+  transform: rotate(-2deg);
+  box-shadow: var(--shadow);
+  width: fit-content;
+  margin: 0 0 2rem 3rem;
+  transition: 0.2s ease;
+}
+
+.projects-section h2:hover {
+  transform: rotate(-1deg) scale(1.05);
+  box-shadow: var(--shadow-hover);
+  background-color: var(--mint);
+}
+
+.projects-section p {
+  text-align: center;
   font-size: 1rem;
+  color: var(--text-color);
 }
 
 /********************************************************************************

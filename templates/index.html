@@ -4,11 +4,21 @@
 
 {% block content %}
   <main>
-    <header class="intro-header">
-      <h1>Hi, I'm Ryan. I build websites that work.</h1>
+    <header>
+      <div class="intro-header">
+        <h1>Hi there, I'm Ryan.</h1>
+        <p>
+          I build responsive websites and useful apps, 
+          from the first design to the finished product.
+        </p>
+        <ul>
+          <li><a href="{{ url_for('projects') }}">Take a Look</a></li>
+          <li><a href="https://github.com/ryhart07" target="_blank" rel="noopener noreferrer">GitHub<img src="../static/images/link-img.png" alt="GitHub"></a></li>
+        </ul>
+      </div>
     </header>
-    <section>
-      <h2>Lorem ipsum dolor</h2>
+    <section class="projects-section">
+      <h2>Stuff I've Made</h2>
       <p>
         Lorem ipsum dolor sit amet consectetur adipisicing elit. 
         Possimus doloribus deleniti pariatur nostrum rerum! Suscipit 
@@ -20,7 +30,7 @@
         hic sint quaerat, provident at. Aperiam, libero.
       </p>
     </section>
-    <section>
+    <section class="about-section">
       <h2>Lorem ipsum dolor</h2>
       <p>
         Lorem ipsum dolor sit amet consectetur adipisicing elit. Harum 

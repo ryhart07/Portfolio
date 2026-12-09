@@ -22,7 +22,6 @@
           <li><a href="{{ url_for('home') }}" {% if request.endpoint == 'home' %}aria-current="page"{% endif %}>Home</a></li>
           <li><a href="{{ url_for('projects') }}" {% if request.endpoint == 'projects' %}aria-current="page"{% endif %}>Projects</a></li>
           <li><a href="{{ url_for('contact') }}" {% if request.endpoint == 'contact' %}aria-current="page"{% endif %}>Contact</a></li>
-          <!--<li><a href="{{ url_for('mockup_home') }}">Mockup</a></li>-->
           <li><a href="https://github.com/ryhart07" target="_blank" rel="noopener noreferrer">GitHub<img src="../static/images/link-img.png" alt="GitHub"></a></li>
         </ul>
       </nav>
