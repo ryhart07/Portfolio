@@ -26,6 +26,7 @@
   padding: 0;
   box-sizing: border-box;
   font-family: var(--body-font);
+  cursor: inherit;
 }
 
 img {
@@ -40,6 +41,12 @@ html {
     linear-gradient(to bottom right, #961111, #f66d6d);
   background-attachment: fixed;
   min-height: 100vh;
+  cursor: url('../static/images/cursor.png'), auto;
+}
+
+:root:active,
+:root:active * {
+  cursor: url('../static/images/cursor-active.png'), auto;
 }
 
 body::before {
@@ -203,10 +210,10 @@ main {
 .intro-header {
   background-color: var(--paper);
   border-radius: 25px;
-  padding: 3rem;
+  padding: clamp(1.25rem, 5vw, 3rem);
   border: 2px solid var(--ink);
   transform: rotate(-2deg);
-  width: 40rem;
+  width: min(100%, 40rem);
   box-shadow: var(--card-shadow);
   transition: 0.2s ease;
 }
@@ -217,7 +224,7 @@ main {
 }
 
 .intro-header h1 {
-  font-size: 5.5rem;
+  font-size: clamp(2.5rem, 10vw, 5.5rem);
   color: var(--text-color);
 }
 
@@ -230,47 +237,52 @@ main {
 .intro-header ul {
   display: flex;
   flex-direction: row;
-  gap: 1rem;
+  flex-wrap: wrap;
+  gap: clamp(0.25rem, 2vw, 1rem);
   list-style: none;
 }
 
-.intro-header ul li a {
+.intro-header ul li a:not(.contact-link) {
   display: flex;
   flex-direction: row;
   color: var(--text-color);
   text-decoration: none;
   background-color: var(--mint);
-  padding: 5px 17px;
-  border: 3px solid var(--ink);
-  border-radius: 0.5rem;
+  padding: clamp(0.15em, 0.7vw, 0.25em) clamp(0.4em, 2vw, 0.85em);
+  border: 0.15em solid var(--ink);
+  border-radius: 0.4em;
   font-family: var(--accent-font);
-  font-size: 1.25rem;
+  font-size: clamp(0.75rem, 3.5vw, 1.25rem);
   transform: rotate(-2deg);
   box-shadow: var(--shadow);
   width: fit-content;
   transition: 0.2s ease;
 }
 
-.intro-header ul li a:hover {
+.intro-header ul li a:not(.contact-link):hover {
   background-color: var(--mint);
   transform: rotate(-1deg) scale(1.05);
   box-shadow: var(--shadow-hover);
 }
 
-.intro-header ul li a[href="https://github.com/ryhart07"] {
+.contact-link {
   display: flex;
   flex-direction: row;
-  background-color: var(--yellow);
+  background-color: var(--paper);
+  border: 0.15em solid var(--ink);
+  padding: clamp(0.15em, 0.7vw, 0.25em) clamp(0.4em, 2vw, 0.85em);
+  font-family: var(--accent-font);
+  font-size: clamp(0.75rem, 3.5vw, 1.25rem);
+  color: var(--text-color);
+  text-decoration: none;
+  border-radius: 0.4em;
   border-color: var(--ink);
   transform: rotate(2deg);
   box-shadow: var(--shadow);
+  transition: 0.2s ease;
 }
 
-.intro-header ul li a[href="https://github.com/ryhart07"] img {
-  filter: invert(1);
-}
-
-.intro-header ul li a[href="https://github.com/ryhart07"]:hover {
+.contact-link:hover {
   border-color: var(--ink);
   transform: rotate(-1deg) scale(1.05);
   box-shadow: var(--shadow-hover);
@@ -286,6 +298,7 @@ main {
 }
 
 .projects-section h2 {
+  cursor: default;
   display: flex;
   flex-direction: row;
   color: var(--text-color);
