@@ -22,7 +22,14 @@
           <li><a href="{{ url_for('home') }}" {% if request.endpoint == 'home' %}aria-current="page"{% endif %}>Home</a></li>
           <li><a href="{{ url_for('projects') }}" {% if request.endpoint == 'projects' %}aria-current="page"{% endif %}>Projects</a></li>
           <li><a href="{{ url_for('contact') }}" {% if request.endpoint == 'contact' %}aria-current="page"{% endif %}>Contact</a></li>
+          <!-- TODO: Replace the GitHub nav item with a menu when the menu is implemented. -->
           <li><a href="https://github.com/ryhart07" target="_blank" rel="noopener noreferrer">GitHub<img src="../static/images/link-img.png" alt="GitHub"></a></li>
+          <!-- Hamburger menu placeholder 
+            <li>Hamburger Menu</li>
+            <li>Reduce Motion</li>
+            <li>Theme Toggle</li>
+            <li><a href="https://github.com/ryhart07" target="_blank" rel="noopener noreferrer">GitHub<img src="../static/images/link-img.png" alt="GitHub"></a></li>
+          -->
         </ul>
       </nav>
     </header>
